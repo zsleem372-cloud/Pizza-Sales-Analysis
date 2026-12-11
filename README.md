@@ -30,6 +30,9 @@ The dataset contains four tables:
 1. **Sales Overview:** Overall KPIs, monthly revenue and orders trends, revenue by category and pizza size.
 2. **Sales Performance:** Best and worst-selling pizzas, orders by day, and orders by hour.
 3. **Insights & Recommendations:** Key business insights and actionable recommendations.
+### Sales Overview
+
+![Sales Overview](https://github.com/zsleem372-cloud/Pizza-Sales-Analysis/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9%202026-12-10%20190105.png?raw=true)
 
 ## Key Insights
 - Friday recorded the highest number of orders (3,538).
