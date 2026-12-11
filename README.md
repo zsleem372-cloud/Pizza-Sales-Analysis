@@ -33,6 +33,9 @@ The dataset contains four tables:
 ### Sales Overview
 
 ![Sales Overview](https://github.com/zsleem372-cloud/Pizza-Sales-Analysis/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9%202026-12-10%20190105.png?raw=true)
+### Sales Performance
+
+![Sales Performance](https://github.com/zsleem372-cloud/Pizza-Sales-Analysis/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9%202026-12-10%20190136.png?raw=true)
 
 ## Key Insights
 - Friday recorded the highest number of orders (3,538).
